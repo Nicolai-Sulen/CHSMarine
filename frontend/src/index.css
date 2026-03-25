@@ -1,0 +1,27 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: Inter, system-ui, sans-serif; color: #1f2937; background: #f8fafc; }
+.app { max-width: 1400px; margin: 0 auto; }
+.hero { display: flex; align-items: center; justify-content: space-between; padding: 4rem 2rem; background: linear-gradient(135deg, #0f172a 0%, #1d4ed8 100%); color: white; }
+.hero-content { max-width: 650px; }
+.hero h1 { font-size: 3rem; margin-bottom: 0.8rem; }
+.hero p { font-size: 1.3rem; margin-bottom: 1.6rem; opacity: 0.9; }
+.btn-primary { text-decoration: none; padding: 0.8rem 1.7rem; background: #22c55e; color: white; font-weight: 700; border-radius: 999px; display: inline-block; }
+.hero-icon { opacity: 0.2; }
+main { padding: 2rem; }
+.about, .services, .contact { margin-bottom: 2rem; background: white; border-radius: 18px; box-shadow: 0 6px 20px rgba(15, 23, 42, 0.08); padding: 1.8rem; }
+.about h2, .services h2, .contact h2 { margin-bottom: 1rem; }
+.about p { margin-bottom: 1rem; line-height: 1.6; }
+.about ul { list-style: inside disc; margin-left: 1rem; }
+.services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 1rem; }
+.service-card { padding: 1rem; border-radius: 12px; background: #eff6ff; }
+.contact form { display: grid; gap: 0.75rem; }
+.contact input, .contact textarea { border: 1px solid #cbd5e1; border-radius: 8px; padding: 0.65rem; }
+.contact textarea { min-height: 120px; resize: vertical; }
+.contact button { width: fit-content; padding: 0.8rem 1.2rem; border: none; border-radius: 999px; background: #2563eb; color: white; cursor: pointer; }
+.status { margin-top: 1rem; font-weight: 600; }
+.status.success { color: #16a34a; }
+.status.error { color: #dc2626; }
+.contact-summary { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1rem; margin-bottom: 2rem; }
+.contact-box, .info-box { padding: 1rem; border-radius: 14px; background: #e2e8f0; }
+.footer { text-align: center; padding: 1.2rem 0; background: #0f172a; color: white; margin-top: 1rem; }
+@media (max-width: 900px) { .hero { flex-direction: column; text-align: center; gap: 1.6rem; } }
